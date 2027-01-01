@@ -1,0 +1,6 @@
+# Drivers that cannot be given to others, or that are better downloaded from their maker. One line for each
+# device, with the address of a ZIP that has the .inf inside:
+#
+# hardware ID | date | version | size in bytes | SHA-256 | https address
+#
+# PCI\VEN_1234&DEV_11E8 | 12/31/2026 | 1.2.3.4 | 10240 | 64 hexadecimal digits | https://example.com/driver.zip

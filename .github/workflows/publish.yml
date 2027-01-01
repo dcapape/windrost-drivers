@@ -1,0 +1,67 @@
+name: Catalogue
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: catalogue-${{ github.ref }}
+
+env:
+  # The commit of windrost whose tool makes the catalogue.
+  WINDROST: 89408835979fc76013744c86bd9ab14b143ee5c9
+  TAG: catalogue-${{ github.run_number }}
+
+jobs:
+  make:
+    name: Make the catalogue
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          path: catalogue
+          persist-credentials: false
+      - uses: actions/checkout@v7
+        with:
+          repository: dcapape/windrost
+          ref: ${{ env.WINDROST }}
+          path: windrost
+          persist-credentials: false
+      # Its linker is the one that the build tool uses.
+      - run: rustup set default-host x86_64-pc-windows-gnu
+      - name: Pack the drivers
+        working-directory: windrost
+        shell: bash
+        run: |
+          cargo xtask drivers ../catalogue/drivers "https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG"
+          cat target/drivers/index.txt
+      - uses: actions/upload-artifact@v7
+        with:
+          name: catalogue
+          path: windrost/target/drivers/
+          if-no-files-found: error
+
+  publish:
+    name: Publish it
+    needs: make
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: catalogue
+          path: files
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$TAG" files/* --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "Catalogue $GITHUB_RUN_NUMBER" --notes "Drivers for the Device Manager of windrost."
