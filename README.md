@@ -4,7 +4,23 @@ The catalogue in which the Device Manager of [windrost](https://github.com/dcapa
 drivers (*Update driver* → *Search automatically for drivers*). windrost downloads the whole list and looks
 for your devices in it on your computer, so nobody is told which ones you have.
 
-There are no drivers in it yet.
+| Folder | Device | Maker | License | Tested in windrost |
+| --- | --- | --- | --- | --- |
+| `virtio-rng` | Random numbers of QEMU and KVM (`virtio-rng-pci`) | Red Hat | BSD-3-Clause | It gives random numbers |
+| `virtio-balloon` | Memory that a virtual machine gives back (`virtio-balloon-pci`) | Red Hat | BSD-3-Clause | The memory goes down when it is asked to |
+| `pvpanic` | Tells QEMU that the system has crashed (`pvpanic-pci`) | Red Hat | BSD-3-Clause | It starts |
+| Link in `links.txt` | Android phones with USB debugging (Google USB Driver, for `adb` and `fastboot`) | Google | [Android SDK](https://developer.android.com/studio/terms): downloaded from Google, not from here | It installs and a program opens the device, with a simulated phone. Neither `adb` nor a real phone has been tested |
+
+The first three are for virtual machines. windrost does not recognize the signature of Google's, so it asks before
+installing it.
+
+Those of Red Hat come from [virtio-win](https://github.com/virtio-win/virtio-win-pkg-scripts) 0.1.302, with their
+files unchanged and signed by Microsoft. The service of `virtio-balloon` that reports the memory in use
+(`blnsvr.exe`) is not included: its `.inf` does not install it.
+
+Of that same collection, these are not here: the disks and the network, because windrost already drives them; the screen,
+because it does not accept such drivers; the serial port, which does not start in windrost; and the sockets, the input
+devices and the shared folders, which have not been tested.
 
 ## Adding one
 

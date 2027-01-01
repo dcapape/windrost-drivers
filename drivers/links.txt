@@ -4,3 +4,38 @@
 # hardware ID | date | version | size in bytes | SHA-256 | https address
 #
 # PCI\VEN_1234&DEV_11E8 | 12/31/2026 | 1.2.3.4 | 10240 | 64 hexadecimal digits | https://example.com/driver.zip
+
+# Google USB Driver, revision 13: Android phones with USB debugging, for adb and fastboot.
+# It has the license of the Android SDK, so it is downloaded from Google: https://developer.android.com/studio/terms
+USB\VID_18D1&PID_0D02 | 08/28/2014 | 11.0.0000.00000 | 8682039 | 360b01d3dfb6c41621a3a64ae570dfac2c9a40cca1b5a1f136ae90d02f5e9e0b | https://dl.google.com/android/repository/usb_driver_r13-windows.zip
+USB\VID_18D1&PID_0D02&MI_01 | 08/28/2014 | 11.0.0000.00000 | 8682039 | 360b01d3dfb6c41621a3a64ae570dfac2c9a40cca1b5a1f136ae90d02f5e9e0b | https://dl.google.com/android/repository/usb_driver_r13-windows.zip
+USB\VID_18D1&PID_4E11 | 08/28/2014 | 11.0.0000.00000 | 8682039 | 360b01d3dfb6c41621a3a64ae570dfac2c9a40cca1b5a1f136ae90d02f5e9e0b | https://dl.google.com/android/repository/usb_driver_r13-windows.zip
+USB\VID_18D1&PID_4E12&MI_01 | 08/28/2014 | 11.0.0000.00000 | 8682039 | 360b01d3dfb6c41621a3a64ae570dfac2c9a40cca1b5a1f136ae90d02f5e9e0b | https://dl.google.com/android/repository/usb_driver_r13-windows.zip
+USB\VID_18D1&PID_4E21 | 08/28/2014 | 11.0.0000.00000 | 8682039 | 360b01d3dfb6c41621a3a64ae570dfac2c9a40cca1b5a1f136ae90d02f5e9e0b | https://dl.google.com/android/repository/usb_driver_r13-windows.zip
+USB\VID_18D1&PID_4E22&MI_01 | 08/28/2014 | 11.0.0000.00000 | 8682039 | 360b01d3dfb6c41621a3a64ae570dfac2c9a40cca1b5a1f136ae90d02f5e9e0b | https://dl.google.com/android/repository/usb_driver_r13-windows.zip
+USB\VID_18D1&PID_4E23 | 08/28/2014 | 11.0.0000.00000 | 8682039 | 360b01d3dfb6c41621a3a64ae570dfac2c9a40cca1b5a1f136ae90d02f5e9e0b | https://dl.google.com/android/repository/usb_driver_r13-windows.zip
+USB\VID_18D1&PID_4E24&MI_01 | 08/28/2014 | 11.0.0000.00000 | 8682039 | 360b01d3dfb6c41621a3a64ae570dfac2c9a40cca1b5a1f136ae90d02f5e9e0b | https://dl.google.com/android/repository/usb_driver_r13-windows.zip
+USB\VID_18D1&PID_4E40 | 08/28/2014 | 11.0.0000.00000 | 8682039 | 360b01d3dfb6c41621a3a64ae570dfac2c9a40cca1b5a1f136ae90d02f5e9e0b | https://dl.google.com/android/repository/usb_driver_r13-windows.zip
+USB\VID_18D1&PID_4E42&MI_01 | 08/28/2014 | 11.0.0000.00000 | 8682039 | 360b01d3dfb6c41621a3a64ae570dfac2c9a40cca1b5a1f136ae90d02f5e9e0b | https://dl.google.com/android/repository/usb_driver_r13-windows.zip
+USB\VID_18D1&PID_4E44&MI_01 | 08/28/2014 | 11.0.0000.00000 | 8682039 | 360b01d3dfb6c41621a3a64ae570dfac2c9a40cca1b5a1f136ae90d02f5e9e0b | https://dl.google.com/android/repository/usb_driver_r13-windows.zip
+USB\VID_18D1&PID_2C10 | 08/28/2014 | 11.0.0000.00000 | 8682039 | 360b01d3dfb6c41621a3a64ae570dfac2c9a40cca1b5a1f136ae90d02f5e9e0b | https://dl.google.com/android/repository/usb_driver_r13-windows.zip
+USB\VID_18D1&PID_2C11 | 08/28/2014 | 11.0.0000.00000 | 8682039 | 360b01d3dfb6c41621a3a64ae570dfac2c9a40cca1b5a1f136ae90d02f5e9e0b | https://dl.google.com/android/repository/usb_driver_r13-windows.zip
+USB\VID_18D1&PID_4EE0 | 08/28/2014 | 11.0.0000.00000 | 8682039 | 360b01d3dfb6c41621a3a64ae570dfac2c9a40cca1b5a1f136ae90d02f5e9e0b | https://dl.google.com/android/repository/usb_driver_r13-windows.zip
+USB\VID_18D1&PID_4EE2&MI_01 | 08/28/2014 | 11.0.0000.00000 | 8682039 | 360b01d3dfb6c41621a3a64ae570dfac2c9a40cca1b5a1f136ae90d02f5e9e0b | https://dl.google.com/android/repository/usb_driver_r13-windows.zip
+USB\VID_18D1&PID_4EE4&MI_02 | 08/28/2014 | 11.0.0000.00000 | 8682039 | 360b01d3dfb6c41621a3a64ae570dfac2c9a40cca1b5a1f136ae90d02f5e9e0b | https://dl.google.com/android/repository/usb_driver_r13-windows.zip
+USB\VID_18D1&PID_4EE6&MI_01 | 08/28/2014 | 11.0.0000.00000 | 8682039 | 360b01d3dfb6c41621a3a64ae570dfac2c9a40cca1b5a1f136ae90d02f5e9e0b | https://dl.google.com/android/repository/usb_driver_r13-windows.zip
+USB\VID_18D1&PID_4EE7 | 08/28/2014 | 11.0.0000.00000 | 8682039 | 360b01d3dfb6c41621a3a64ae570dfac2c9a40cca1b5a1f136ae90d02f5e9e0b | https://dl.google.com/android/repository/usb_driver_r13-windows.zip
+USB\VID_18D1&PID_D001 | 08/28/2014 | 11.0.0000.00000 | 8682039 | 360b01d3dfb6c41621a3a64ae570dfac2c9a40cca1b5a1f136ae90d02f5e9e0b | https://dl.google.com/android/repository/usb_driver_r13-windows.zip
+USB\VID_18D1&PID_9001 | 08/28/2014 | 11.0.0000.00000 | 8682039 | 360b01d3dfb6c41621a3a64ae570dfac2c9a40cca1b5a1f136ae90d02f5e9e0b | https://dl.google.com/android/repository/usb_driver_r13-windows.zip
+USB\VID_18D1&PID_9001&MI_01 | 08/28/2014 | 11.0.0000.00000 | 8682039 | 360b01d3dfb6c41621a3a64ae570dfac2c9a40cca1b5a1f136ae90d02f5e9e0b | https://dl.google.com/android/repository/usb_driver_r13-windows.zip
+USB\VID_18D1&PID_9003 | 08/28/2014 | 11.0.0000.00000 | 8682039 | 360b01d3dfb6c41621a3a64ae570dfac2c9a40cca1b5a1f136ae90d02f5e9e0b | https://dl.google.com/android/repository/usb_driver_r13-windows.zip
+USB\VID_18D1&PID_9003&MI_01 | 08/28/2014 | 11.0.0000.00000 | 8682039 | 360b01d3dfb6c41621a3a64ae570dfac2c9a40cca1b5a1f136ae90d02f5e9e0b | https://dl.google.com/android/repository/usb_driver_r13-windows.zip
+USB\VID_18D1&PID_9004 | 08/28/2014 | 11.0.0000.00000 | 8682039 | 360b01d3dfb6c41621a3a64ae570dfac2c9a40cca1b5a1f136ae90d02f5e9e0b | https://dl.google.com/android/repository/usb_driver_r13-windows.zip
+USB\VID_18D1&PID_9005 | 08/28/2014 | 11.0.0000.00000 | 8682039 | 360b01d3dfb6c41621a3a64ae570dfac2c9a40cca1b5a1f136ae90d02f5e9e0b | https://dl.google.com/android/repository/usb_driver_r13-windows.zip
+USB\VID_18D1&PID_9005&MI_00 | 08/28/2014 | 11.0.0000.00000 | 8682039 | 360b01d3dfb6c41621a3a64ae570dfac2c9a40cca1b5a1f136ae90d02f5e9e0b | https://dl.google.com/android/repository/usb_driver_r13-windows.zip
+USB\VID_18D1&PID_9006 | 08/28/2014 | 11.0.0000.00000 | 8682039 | 360b01d3dfb6c41621a3a64ae570dfac2c9a40cca1b5a1f136ae90d02f5e9e0b | https://dl.google.com/android/repository/usb_driver_r13-windows.zip
+USB\VID_18D1&PID_4D00 | 08/28/2014 | 11.0.0000.00000 | 8682039 | 360b01d3dfb6c41621a3a64ae570dfac2c9a40cca1b5a1f136ae90d02f5e9e0b | https://dl.google.com/android/repository/usb_driver_r13-windows.zip
+USB\VID_18D1&PID_4D02&MI_01 | 08/28/2014 | 11.0.0000.00000 | 8682039 | 360b01d3dfb6c41621a3a64ae570dfac2c9a40cca1b5a1f136ae90d02f5e9e0b | https://dl.google.com/android/repository/usb_driver_r13-windows.zip
+USB\VID_18D1&PID_4D04&MI_02 | 08/28/2014 | 11.0.0000.00000 | 8682039 | 360b01d3dfb6c41621a3a64ae570dfac2c9a40cca1b5a1f136ae90d02f5e9e0b | https://dl.google.com/android/repository/usb_driver_r13-windows.zip
+USB\VID_18D1&PID_4D06&MI_01 | 08/28/2014 | 11.0.0000.00000 | 8682039 | 360b01d3dfb6c41621a3a64ae570dfac2c9a40cca1b5a1f136ae90d02f5e9e0b | https://dl.google.com/android/repository/usb_driver_r13-windows.zip
+USB\VID_18D1&PID_4D07 | 08/28/2014 | 11.0.0000.00000 | 8682039 | 360b01d3dfb6c41621a3a64ae570dfac2c9a40cca1b5a1f136ae90d02f5e9e0b | https://dl.google.com/android/repository/usb_driver_r13-windows.zip
