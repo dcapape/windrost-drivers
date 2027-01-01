@@ -14,7 +14,7 @@ concurrency:
 
 env:
   # The commit of windrost whose tool makes the catalogue.
-  WINDROST: 89408835979fc76013744c86bd9ab14b143ee5c9
+  WINDROST: 74131d749bde7fc9c02781e059fd55a56036fcbb
   TAG: catalogue-${{ github.run_number }}
 
 jobs:

@@ -1,0 +1,10 @@
+# From which version of windrost each driver works. One line for each folder:
+#
+# folder | version
+#
+# The drivers of links.txt have it at the end of their lines. windrost 0.1.0 cannot install any driver.
+
+pvpanic | 0.2.0
+virtio-balloon | 0.2.0
+virtio-rng | 0.2.0
+virtio-serial | 0.2.0
